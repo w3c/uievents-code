@@ -74,7 +74,7 @@ path: stylesheet-extra.include
 
 		This specification uses the following conventions:
 
-		* The <em>[=key cap=]</em></a> or label printed on a key is shown as
+		* The <em>[=key cap=]</em> or label printed on a key is shown as
 			KEYCAP{&darr;}, KEYCAP{=} or KEYCAP{Q}. This is used to refer to a
 			key from the user's perspective without regard for the
 			{{KeyboardEvent/key}} and {{KeyboardEvent/code}} values in the
@@ -112,7 +112,7 @@ path: stylesheet-extra.include
 
 			<figure id="figure-keyboard-sections">
 				<img src="images/keyboard-sections.svg" width="684" height="225"
-					alt="The five general sections of a standard keyboard" />
+					alt="The five general sections of a standard keyboard">
 				<figcaption>The five general sections of a standard keyboard</figcaption>
 			</figure>
 
@@ -149,7 +149,7 @@ path: stylesheet-extra.include
 			occupy two-rows.
 
 			<figure id="figure-keyboard-101-us">
-				<img src="images/keyboard-101-us.svg" width="684" height="225" alt="Standard '101' keyboard layout" />
+				<img src="images/keyboard-101-us.svg" width="684" height="225" alt="Standard '101' keyboard layout">
 				<figcaption>Standard "101" keyboard layout showing unmodified US key values</figcaption>
 			</figure>
 
@@ -171,7 +171,7 @@ path: stylesheet-extra.include
 			layout shown below this key maps to a KEYCAP{\/}.
 
 			<figure id="figure-keyboard-101-russian">
-				<img src="images/keyboard-101-russian.svg" width="684" height="225" alt="Alternate '101' keyboard layout" />
+				<img src="images/keyboard-101-russian.svg" width="684" height="225" alt="Alternate '101' keyboard layout">
 				<figcaption>Alternate "101" keyboard layout showing unmodified Russian key values</figcaption>
 			</figure>
 
@@ -198,7 +198,7 @@ path: stylesheet-extra.include
 			code CODE{Backslash} is used for both of these keys.
 
 			<figure id="figure-keyboard-102-uk">
-				<img src="images/keyboard-102-uk.svg" width="684" height="225" alt="Standard '102' keyboard layout" />
+				<img src="images/keyboard-102-uk.svg" width="684" height="225" alt="Standard '102' keyboard layout">
 				<figcaption>Standard "102" keyboard layout showing unmodified UK key values</figcaption>
 			</figure>
 
@@ -216,7 +216,7 @@ path: stylesheet-extra.include
 				CODE{Lang1} ("HangulMode", labelled KEYCAP{한/영} PHONETIC{han/yeong}).
 
 			<figure id="figure-keyboard-103-korean">
-				<img src="images/keyboard-103-korean.svg" width="684" height="225" alt="Korean '103' keyboard layout" />
+				<img src="images/keyboard-103-korean.svg" width="684" height="225" alt="Korean '103' keyboard layout">
 				<figcaption>Korean "103" keyboard layout showing unmodified Korean key values</figcaption>
 			</figure>
 
@@ -235,7 +235,7 @@ path: stylesheet-extra.include
 			CODE{NumpadDecimal} key is labelled KEYCAP{,}.
 
 			<figure id="figure-keyboard-104-brazilian">
-				<img src="images/keyboard-104-brazilian.svg" width="684" height="225" alt="Standard '104' keyboard layout" />
+				<img src="images/keyboard-104-brazilian.svg" width="684" height="225" alt="Standard '104' keyboard layout">
 				<figcaption>Standard "104" keyboard layout showing unmodified Brazilian key values</figcaption>
 			</figure>
 
@@ -259,7 +259,7 @@ path: stylesheet-extra.include
 				CODE{KanaMode} (labelled KEYCAP{カタカナ/ひらがな/ローマ字} PHONETIC{katakana/hiragana/romaji}).
 
 			<figure id="figure-keyboard-106-japanese">
-				<img src="images/keyboard-106-japanese.svg" width="684" height="225" alt="Standard '106' keyboard layout" />
+				<img src="images/keyboard-106-japanese.svg" width="684" height="225" alt="Standard '106' keyboard layout">
 				<figcaption>Standard "106" keyboard layout showing unmodified Japanese key values</figcaption>
 			</figure>
 
@@ -273,7 +273,7 @@ path: stylesheet-extra.include
 			but there are some differences as noted in the following figure.
 
 			<figure id="figure-keyboard-mac">
-				<img src="images/keyboard-mac.svg" width="684" height="225" alt="Apple extended keyboard layout" />
+				<img src="images/keyboard-mac.svg" width="684" height="225" alt="Apple extended keyboard layout">
 				<figcaption>Apple extended keyboard layout showing unmodified English key values</figcaption>
 			</figure>
 
@@ -289,7 +289,7 @@ path: stylesheet-extra.include
 			are usually combined with other keys or removed altogether.
 
 			<figure id="figure-keyboard-laptop-mac">
-				<img src="images/keyboard-laptop-mac.svg" width="420" height="180" alt="Apple laptop keyboard layout" />
+				<img src="images/keyboard-laptop-mac.svg" width="420" height="180" alt="Apple laptop keyboard layout">
 				<figcaption>Apple laptop keyboard layout</figcaption>
 			</figure>
 
@@ -298,7 +298,7 @@ path: stylesheet-extra.include
 			is added on the left.
 
 			<figure id="figure-keyboard-laptop">
-				<img src="images/keyboard-laptop.svg" width="460" height="180" alt="Sample PC laptop keyboard layout" />
+				<img src="images/keyboard-laptop.svg" width="460" height="180" alt="Sample PC laptop keyboard layout">
 				<figcaption>Sample PC laptop keyboard layout</figcaption>
 			</figure>
 
@@ -342,7 +342,7 @@ path: stylesheet-extra.include
 		</p>
 
 		<figure id="figure-numeric-keypad">
-			<img src="images/mobile-keypad.svg" width="140" height="305" alt="Mobile keypad layout" />
+			<img src="images/mobile-keypad.svg" width="140" height="305" alt="Mobile keypad layout">
 			<figcaption>A graphical depiction of a generic mobile keypad.</figcaption>
 		</figure>
 
@@ -364,7 +364,7 @@ path: stylesheet-extra.include
 		KEYCAP{Play}, KEYCAP{Pause}, KEYCAP{Up}, KEYCAP{Menu} or KEYCAP{Exit}).
 
 		<figure id="figure-media-remote-control">
-			<img src="images/remote-control.svg" width="102" height="422" alt="A sample media remote control" />
+			<img src="images/remote-control.svg" width="102" height="422" alt="A sample media remote control">
 			<figcaption>A graphical depiction of a media remote control.</figcaption>
 		</figure>
 
@@ -445,7 +445,7 @@ path: stylesheet-extra.include
 			values) based on the current locale and keyboard layout.
 
 			<figure id="figure-keyboard-codes-alphanum1">
-				<img src="images/keyboard-codes-alphanum1.svg" width="653" height="225" alt="The writing system keys" />
+				<img src="images/keyboard-codes-alphanum1.svg" width="653" height="225" alt="The writing system keys">
 				<figcaption>The [=writing system keys=] in the [=alphanumeric section=]</figcaption>
 			</figure>
 
@@ -556,7 +556,7 @@ path: stylesheet-extra.include
 			current keyboard layout.
 
 			<figure id="figure-keyboard-codes-alphanum2">
-				<img src="images/keyboard-codes-alphanum2.svg" width="653" height="225" alt="The standard set of functional keys" />
+				<img src="images/keyboard-codes-alphanum2.svg" width="653" height="225" alt="The standard set of functional keys">
 				<figcaption>The standard set of [=functional keys=] in the [=alphanumeric section=]</figcaption>
 			</figure>
 
@@ -593,7 +593,7 @@ path: stylesheet-extra.include
 			different {{KeyboardEvent/code}} values.
 
 			<figure id="figure-function-row-a">
-				<img src="images/functional-row-a.svg" width="700" height="160" alt="Comparison of the lower row of functional keys" />
+				<img src="images/functional-row-a.svg" width="700" height="160" alt="Comparison of the lower row of functional keys">
 				<figcaption>Comparison of the lower row of [=functional keys=] on different keyboards</figcaption>
 			</figure>
 
@@ -620,7 +620,7 @@ path: stylesheet-extra.include
 		KEYCAP{PageUp} and KEYCAP{Insert}.
 
 		<figure id="figure-control-pad">
-			<img src="images/control-pad.svg" width="495" height="135" alt="Standard Control Pad layouts" />
+			<img src="images/control-pad.svg" width="495" height="135" alt="Standard Control Pad layouts">
 			<figcaption>Standard [=control pad=] layouts</figcaption>
 		</figure>
 
@@ -648,7 +648,7 @@ path: stylesheet-extra.include
 
 
 		<figure id="figure-arrow-pad">
-			<img src="images/arrow-pad.svg" width="160" height="115" alt="Standard Arrow Pad layout" />
+			<img src="images/arrow-pad.svg" width="160" height="115" alt="Standard Arrow Pad layout">
 			<figcaption>Standard [=arrow pad=] layout</figcaption>
 		</figure>
 
@@ -672,7 +672,7 @@ path: stylesheet-extra.include
 		A <dfn>keypad</dfn> is an alternate term for [=numpad=].
 
 		<figure id="figure-numpad">
-			<img src="images/numpad.svg" width="606" height="247" alt="Standard Numpad layouts" />
+			<img src="images/numpad.svg" width="606" height="247" alt="Standard Numpad layouts">
 			<figcaption>Standard [=numpad=] Layouts</figcaption>
 		</figure>
 
@@ -681,7 +681,7 @@ path: stylesheet-extra.include
 		arrange number keys in a grid.
 
 		<figure id="figure-numpad-mobile">
-			<img src="images/numpad-mobile.svg" width="135" height="180" alt="Standard mobile keypad layout" />
+			<img src="images/numpad-mobile.svg" width="135" height="180" alt="Standard mobile keypad layout">
 			<figcaption>Standard Mobile Keypad Layout</figcaption>
 		</figure>
 
@@ -935,7 +935,7 @@ path: stylesheet-extra.include
 
 <h2 id="security">Security Considerations</h2>
 
-	The <a href="https://www.w3.org/TR/security-privacy-questionnaire/">Security and Privacy Self-Review Questionairre</a>
+	The <a href="https://www.w3.org/TR/security-privacy-questionnaire/">Security and Privacy Self-Review Questionnaire</a>
 	has been completed with the following notes:
 	
 	* <em>2.1 What information might this feature expose to Web sites or other parties, and for what purposes is that exposure necessary?</em>:
@@ -952,7 +952,7 @@ path: stylesheet-extra.include
 	
 <h2 id="privacy">Privacy Considerations</h2>
 
-	The <a href="https://www.w3.org/TR/security-privacy-questionnaire/">Security and Privacy Self-Review Questionairre</a>
+	The <a href="https://www.w3.org/TR/security-privacy-questionnaire/">Security and Privacy Self-Review Questionnaire</a>
 	has been completed with the following notes:
 	
 	* <em>2.6 Do the features in your specification expose information about the underlying platform to origins?</em>:
