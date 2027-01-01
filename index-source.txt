@@ -121,7 +121,7 @@ path: stylesheet-extra.include
 			*	The [=alphanumeric section=] is the main part of the
 				keyboard and is where most of the keyboard variation occurs.
 				When a user selects a keyboard layout, it is the keys in this
-				sections that are most affected.
+				section that are most affected.
 			*	The [=control pad=] and [=arrow pad=]
 				sections contain the arrow keys and other editing keys.
 			*	The [=numpad=] (also known as the "numeric [=keypad=]"
